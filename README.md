@@ -1,66 +1,106 @@
-# 👋 Hi, I’m Fahad Yusef Alshwihani  
-**Computer Engineer | Full‑Stack Developer | UI/UX Designer**
+# 👋 Hi, I'm Fahad Yusef Alshwihani
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/Fahad-Alshwihani)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=flat&logo=github)](https://github.com/FahadAlshwihani)
-[![Email](https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail)](mailto:fhdalshamri134@gmail.com)
+**Full-Stack Engineer | Django, DRF & React | Infrastructure & Systems**
 
----
+I am a Computer Engineer with hands-on experience building, deploying, and maintaining production-ready web applications and business systems.
 
-### 💡 About Me
-Versatile and motivated **Computer Engineering** graduate with a strong foundation in both hardware and software systems.  
-I’m passionate about **bridging the gap between software and hardware** to deliver optimized, efficient computing solutions.  
-🌍 Based in **Hail, Saudi Arabia** – open to collaborating on exciting projects and sharing knowledge.
+My work focuses on designing scalable backend architectures, developing modern web applications, managing Linux-based production environments, and supporting infrastructure operations.
 
 ---
 
-### 🛠️ Tech Stack
-- **Frontend:** React.js, JavaScript, UI/UX Design
-- **Backend:** Django, Python, REST APIs
-- **Databases:** SQL, Data Analysis, Google Sheets Integration
-- **Others:** Hardware & Software troubleshooting, IoT, Digital Transformation
+## 🚀 Core Expertise
+
+### Backend Development
+
+* Python
+* Django
+* Django REST Framework
+* REST APIs
+* Authentication & Authorization
+
+### Frontend Development
+
+* React.js
+* JavaScript
+* HTML/CSS
+
+### Databases
+
+* PostgreSQL
+* MySQL
+* SQL Query Optimization
+
+### Infrastructure & Deployment
+
+* Linux (Ubuntu)
+* VPS Management
+* Nginx
+* Gunicorn
+* SSL & Domain Configuration
+* Email Systems
+
+### Systems Administration
+
+* Active Directory
+* Windows Server
+* Access Management
+* Backup & Recovery
 
 ---
 
-### 📌 Featured Projects
-🚀 *Here are some of my favorite repositories:*
+## 📌 Featured Projects
 
-- 🔧 [**Travel Budget Tracker**](#) – A collaborative expense-tracking app built with **React & Django**.  
-- 🎨 [**UI/UX Components Library**](#) – Reusable components with modern design principles.  
-- 📡 [**IoT Data Acquisition System**](#) – Real-time data system with a user-friendly dashboard.
-- 🏆 [**My League**](#) – A modern tournament manager to organize leagues, track matches, and view standings in real time.
-*(More projects coming soon!)*
+### Recruitment Management Platform
 
----
+Full-stack recruitment system built using Django, DRF, React.js, and PostgreSQL.
 
-### 📈 Experience
-- **Computer Engineer Intern – Emara Hail** *(Jan 2024 – Jul 2024)*  
-  *Designed and implemented* a real-time data acquisition system with a user-friendly UI.  
-  *Collaborated* with senior engineers and *documented* technical procedures for knowledge transfer.
+Features:
 
-- **Data Entry Specialist – Gloria Jean’s Coffee** *(Oct 2021 – Oct 2023)*  
-  Achieved and maintained **99.5% accuracy** in data entry through attention to detail and a self-verification process.
+* Candidate Management
+* CV Database
+* Authentication & Authorization
+* CMS Functionality
+* Advanced Filtering
+* VPS Deployment
 
 ---
 
-### 🎓 Education
-**Bachelor’s in Computer Engineering**  
-University of Hail – *Jan 2019 – Aug 2024*
+### Content Management System (CMS)
+
+Dynamic CMS platform designed to manage pages, forms, content, and business workflows.
+
+Features:
+
+* Dynamic Content Management
+* Role-Based Access Control
+* API-Driven Architecture
+* Multi-Module Administration
 
 ---
 
-### 🏅 Certifications
-- REST API with Python & Django – Tuwaiq Academy *(2025)*
-- Building Interactive Websites with React.js – Tuwaiq Academy *(2025)*
-- Introduction to IoT & Digital Transformation – Cisco *(2024)*
-- AI and Digital Content Management – Hail, Saudi Arabia *(2023)*
+### Operations & Management Systems
+
+Custom internal systems developed to automate business workflows and improve operational efficiency.
+
+Features:
+
+* Workflow Automation
+* Database-Driven Operations
+* Secure Authentication
+* Responsive User Interfaces
 
 ---
 
-### 📫 Let’s Connect
-💌 **Email:** [fhdalshamri134@gmail.com](mailto:fhdalshamri134@gmail.com)  
-🌐 **LinkedIn:** [Fahad Al-shwihani](https://www.linkedin.com/in/Fahad-Alshwihani)
+## 💼 Professional Experience
+
+### Full-Stack Engineer | Infrastructure & Systems
+
+Responsible for developing web applications, managing production environments, administering databases, and supporting infrastructure operations.
 
 ---
 
-⭐️ *If you like my work, feel free to follow me and star my repositories!*  
+## 📫 Connect With Me
+
+LinkedIn: https://www.linkedin.com/in/fahad-alshwihani/
+
+GitHub: https://github.com/FahadAlshwihani
