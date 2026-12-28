@@ -12,7 +12,7 @@ My work combines **Python, Django REST Framework, React, and PostgreSQL** with h
 
 ## Professional Certifications
 
-<a href="https://www.credly.com/badges/6fcb1d2a-1bcd-4651-af5c-09f3a75eb7de/public_url"><img src="https://images.credly.com/size/340x340/images/00634f82-b07f-4bbd-a6bb-53de4e1a5e8d/image.png" alt="AWS Certified Cloud Practitioner" width="140"></a>
+<a href="https://www.credly.com/badges/6fcb1d2a-1bcd-4651-af5c-09f3a75eb7de/public_url"><img src="./aws-certified-cloud-practitioner.png" alt="AWS Certified Cloud Practitioner" width="140"></a>
 
 **AWS Certified Cloud Practitioner (CLF-C02)** — Amazon Web Services
 
