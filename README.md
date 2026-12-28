@@ -6,19 +6,25 @@ I build and maintain production web applications, from API and database design t
 
 My work combines **Python, Django REST Framework, React, and PostgreSQL** with hands-on experience in **Linux servers, VPS deployments, and IT infrastructure administration**. I focus on secure, maintainable systems that work beyond the development environment.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-30363D?style=flat-square&logo=firefoxbrowser&logoColor=white)](https://fyaa.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fahad-alshwihani/) [![GitHub](https://img.shields.io/badge/GitHub-30363D?style=flat-square&logo=github&logoColor=white)](https://github.com/FahadAlshwihani)
+[![Portfolio](https://img.shields.io/badge/Portfolio-30363D?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxwYXRoIGQ9Ik0yIDEyaDIwTTEyIDJhMTUgMTUgMCAwIDEgMCAyME0xMiAyYTE1IDE1IDAgMCAwIDAgMjAiLz48L3N2Zz4%3D)](https://fyaa.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fahad-alshwihani/) [![GitHub](https://img.shields.io/badge/GitHub-30363D?style=flat-square&logo=github&logoColor=white)](https://github.com/FahadAlshwihani)
 
 ---
 
 ## Professional Certifications
 
-<a href="https://www.credly.com/badges/6fcb1d2a-1bcd-4651-af5c-09f3a75eb7de/public_url"><img src="./aws-certified-cloud-practitioner.png" alt="AWS Certified Cloud Practitioner" width="140"></a>
-
-**AWS Certified Cloud Practitioner (CLF-C02)** — Amazon Web Services
-
-This foundational certification complements my practical experience with application hosting and infrastructure operations. [About the AWS digital credential](https://aws.amazon.com/certification/certification-digital-badges/).
-
-[Verify credential on Credly](https://www.credly.com/badges/6fcb1d2a-1bcd-4651-af5c-09f3a75eb7de/public_url)
+<table>
+<tr>
+<td width="160" align="center" valign="middle"><a href="https://www.credly.com/badges/6fcb1d2a-1bcd-4651-af5c-09f3a75eb7de/public_url"><img src="./aws-certified-cloud-practitioner.png" alt="AWS Certified Cloud Practitioner" width="140"></a></td>
+<td valign="middle">
+<strong>AWS Certified Cloud Practitioner (CLF-C02)</strong><br>
+Amazon Web Services
+<br><br>
+This foundational certification complements my practical experience with application hosting and infrastructure operations.
+<br><br>
+<a href="https://www.credly.com/badges/6fcb1d2a-1bcd-4651-af5c-09f3a75eb7de/public_url">Verify credential on Credly</a>
+</td>
+</tr>
+</table>
 
 ---
 
