@@ -6,11 +6,13 @@ I build and maintain production web applications, from API and database design t
 
 My work combines **Python, Django REST Framework, React, and PostgreSQL** with hands-on experience in **Linux servers, VPS deployments, and IT infrastructure administration**. I focus on secure, maintainable systems that work beyond the development environment.
 
-[**Explore my portfolio**](https://fyaa.io/) · [**Connect on LinkedIn**](https://www.linkedin.com/in/fahad-alshwihani/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-30363D?style=flat-square&logo=firefoxbrowser&logoColor=white)](https://fyaa.io/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fahad-alshwihani/) [![GitHub](https://img.shields.io/badge/GitHub-30363D?style=flat-square&logo=github&logoColor=white)](https://github.com/FahadAlshwihani)
 
 ---
 
 ## Professional Certifications
+
+<a href="https://www.credly.com/badges/6fcb1d2a-1bcd-4651-af5c-09f3a75eb7de/public_url"><img src="https://images.credly.com/size/340x340/images/00634f82-b07f-4bbd-a6bb-53de4e1a5e8d/image.png" alt="AWS Certified Cloud Practitioner" width="140"></a>
 
 **AWS Certified Cloud Practitioner (CLF-C02)** — Amazon Web Services
 
