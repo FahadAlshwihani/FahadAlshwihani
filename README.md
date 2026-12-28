@@ -1,108 +1,54 @@
-# 👋 Hi, I'm Fahad Yusef Alshwihani
+# Fahad Yusef Alshwihani
 
-**Full-Stack Engineer | Django, DRF & React | Infrastructure & Systems**
+**Computer Engineer · Full-Stack Developer · Infrastructure & Systems**
 
-I am a Computer Engineer with hands-on experience building, deploying, and maintaining production-ready web applications and business systems.
+I build and maintain production web applications, from API and database design through frontend development, deployment, and day-to-day operations.
 
-My work focuses on designing scalable backend architectures, developing modern web applications, managing Linux-based production environments, and supporting infrastructure operations.
+My work combines **Python, Django REST Framework, React, and PostgreSQL** with hands-on experience in **Linux servers, VPS deployments, and IT infrastructure administration**. I focus on secure, maintainable systems that work beyond the development environment.
 
----
-
-## 🚀 Core Expertise
-
-### Backend Development
-
-* Python
-* Django
-* Django REST Framework
-* REST APIs
-* Authentication & Authorization
-
-### Frontend Development
-
-* React.js
-* JavaScript
-* HTML/CSS
-
-### Databases
-
-* PostgreSQL
-* MySQL
-* SQL Query Optimization
-
-### Infrastructure & Deployment
-
-* Linux (Ubuntu)
-* VPS Management
-* Nginx
-* Gunicorn
-* SSL & Domain Configuration
-* Email Systems
-
-### Systems Administration
-
-* Active Directory
-* Windows Server
-* Access Management
-* Backup & Recovery
+[**Explore my portfolio**](https://fyaa.io/) · [**Connect on LinkedIn**](https://www.linkedin.com/in/fahad-alshwihani/)
 
 ---
 
-## 📌 Featured Projects
+## AWS Certification
 
-### Recruitment Management Platform
+**AWS Certified Cloud Practitioner (CLF-C02)** — Amazon Web Services
 
-Full-stack recruitment system built using Django, DRF, React.js, and PostgreSQL.
+This foundational certification complements my practical experience with application hosting and infrastructure operations. [About the AWS digital credential](https://aws.amazon.com/certification/certification-digital-badges/).
 
-Features:
-
-* Candidate Management
-* CV Database
-* Authentication & Authorization
-* CMS Functionality
-* Advanced Filtering
-* VPS Deployment
+> Credential verification: a personal Credly verification link can be added here once available.
 
 ---
 
-### Content Management System (CMS)
+## What I Work On
 
-Dynamic CMS platform designed to manage pages, forms, content, and business workflows.
+| Area | Tools & focus |
+| --- | --- |
+| **Backend & APIs** | Python, Django, Django REST Framework, REST APIs, authentication and authorization |
+| **Frontend** | React, JavaScript, HTML, CSS, responsive and bilingual user experiences |
+| **Data** | PostgreSQL, MySQL, relational modeling and query optimization |
+| **Deployment & operations** | Linux (Ubuntu), VPS, Nginx, Gunicorn, HTTPS, domains and production maintenance |
+| **IT infrastructure** | Windows Server, Active Directory, access management, backups and troubleshooting |
 
-Features:
+## Selected Work
 
-* Dynamic Content Management
-* Role-Based Access Control
-* API-Driven Architecture
-* Multi-Module Administration
+I share selected implementations and case studies on **[fyaa.io/projects](https://fyaa.io/projects)**, including business platforms, internal management tools, and interactive web applications.
 
----
+| Project | Focus | Links |
+| --- | --- | --- |
+| **Interactive Portfolio** | Responsive, bilingual portfolio with interactive visual experiences | [Website](https://fyaa.io/) · [Repository](https://github.com/FahadAlshwihani/PORTFOLIO) |
+| **TripSplit** | Shared trip expense and budget tracking | [Frontend repository](https://github.com/FahadAlshwihani/TripSplit-FrontEnd) |
+| **Student Result Viewer** | Web-based student results interface | [Repository](https://github.com/FahadAlshwihani/StudentResultViewer) |
+| **Dorina** | Web application development | [Repository](https://github.com/FahadAlshwihani/Dorina) |
 
-### Operations & Management Systems
+Additional client and internal projects are presented through the portfolio where public source code is not available.
 
-Custom internal systems developed to automate business workflows and improve operational efficiency.
+## Engineering Approach
 
-Features:
-
-* Workflow Automation
-* Database-Driven Operations
-* Secure Authentication
-* Responsive User Interfaces
-
----
-
-## 💼 Professional Experience
-
-### Full-Stack Engineer | Infrastructure & Systems
-
-Responsible for developing web applications, managing production environments, administering databases, and supporting infrastructure operations.
+I enjoy connecting software engineering with the operational realities of running systems: clean API boundaries, practical security, reliable deployment, performance, and long-term maintainability.
 
 ---
 
-## 📫 Connect With Me
+**Based in Saudi Arabia · Open to relevant engineering and IT opportunities**
 
-LinkedIn: https://www.linkedin.com/in/fahad-alshwihani/
-
-GitHub: https://github.com/FahadAlshwihani
-
-Portfolio: https://fyaa.io/
+[Portfolio](https://fyaa.io/) · [LinkedIn](https://www.linkedin.com/in/fahad-alshwihani/) · [GitHub](https://github.com/FahadAlshwihani)
