@@ -10,13 +10,13 @@ My work combines **Python, Django REST Framework, React, and PostgreSQL** with h
 
 ---
 
-## AWS Certification
+## Professional Certifications
 
 **AWS Certified Cloud Practitioner (CLF-C02)** — Amazon Web Services
 
 This foundational certification complements my practical experience with application hosting and infrastructure operations. [About the AWS digital credential](https://aws.amazon.com/certification/certification-digital-badges/).
 
-> Credential verification: a personal Credly verification link can be added here once available.
+[Verify credential on Credly](https://www.credly.com/badges/6fcb1d2a-1bcd-4651-af5c-09f3a75eb7de/public_url)
 
 ---
 
