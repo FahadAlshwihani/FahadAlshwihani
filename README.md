@@ -32,7 +32,7 @@ This foundational certification complements my practical experience with applica
 
 ## Selected Work
 
-I share selected implementations and case studies on **[fyaa.io/projects](https://fyaa.io/projects)**, including business platforms, internal management tools, and interactive web applications.
+I share selected implementations and case studies on **[fyaa.io/projects](https://fyaa.io/#projects)**, including business platforms, internal management tools, and interactive web applications.
 
 | Project | Focus | Links |
 | --- | --- | --- |
